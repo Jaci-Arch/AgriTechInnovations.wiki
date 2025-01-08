@@ -1,0 +1,1 @@
+To get started with Jaci-Arch/Python, clone the repository, install dependencies with `pip install -r requirements.txt`, and follow the README for setup instructions and usage examples.
